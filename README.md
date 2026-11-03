@@ -55,12 +55,13 @@ Open **Settings → Models** and click **Sign in with Grok** on **Grok (xAI 订�
 
 1. Complete xAI authorization in the browser. The confirmation code is issued by xAI for that attempt; it is not shared across machines or clicks.
 2. Return to a session and select a Grok model. If the current session still targets DeepSeek, start a new session before sending.
+3. Grok 4.x models accept image input: attach an image in the composer and ask. The plugin sends the image with the request.
 
 The DSH process must be able to reach `https://auth.x.ai` and `https://cli-chat-proxy.grok.com`. Sign-in, the model catalog, and chat share the same proxy stack (`HTTPS_PROXY` or the macOS system proxy). If a browser can open those hosts but sign-in or sending a message still fails, set the proxy in the environment that launches `dsh web` and retry.
 
 If the official Grok CLI is already signed in, that session is reused silently. Machines without the CLI are not asked to run `grok login`.
 
-Sign-out is on the same row. It clears this plugin's session immediately and does not delete the official Grok CLI login file. CLI reuse stays off until Sign in is clicked again. If an older build signs back in immediately after Sign out, or sign-in works but chat fails with `TRANSPORT`, update to 0.2.10 and fully restart `dsh web`.
+Sign-out is on the same row. It clears this plugin's session immediately and does not delete the official Grok CLI login file. CLI reuse stays off until Sign in is clicked again. If an older build signs back in immediately after Sign out, or sign-in works but chat fails with `TRANSPORT`, update to 0.2.12 and fully restart DSH.
 
 ## Requirements
 
