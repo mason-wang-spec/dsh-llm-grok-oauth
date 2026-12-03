@@ -12,12 +12,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/wangyaominde/dsh-llm-grok-oauth.git"
+    "url": "git+https://github.com/mason-wang-spec/dsh-llm-grok-oauth.git"
   },
   "bugs": {
-    "url": "https://github.com/wangyaominde/dsh-llm-grok-oauth/issues"
+    "url": "https://github.com/mason-wang-spec/dsh-llm-grok-oauth/issues"
   },
-  "homepage": "https://github.com/wangyaominde/dsh-llm-grok-oauth#readme",
+  "homepage": "https://github.com/mason-wang-spec/dsh-llm-grok-oauth#readme",
   "author": "wangyaominde",
   "type": "module",
   "main": "lib/index.js",
@@ -48,14 +48,14 @@
     },
     "market": {
       "displayName": "Grok OAuth",
-      "icon": "https://raw.githubusercontent.com/wangyaominde/dsh-llm-grok-oauth/main/docs/icon.png",
+      "icon": "https://raw.githubusercontent.com/mason-wang-spec/dsh-llm-grok-oauth/main/docs/icon.png",
       "categories": [
         "llm",
         "provider",
         "oauth"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/wangyaominde/dsh-llm-grok-oauth/main/docs/en/models-login.jpg"
+        "https://raw.githubusercontent.com/mason-wang-spec/dsh-llm-grok-oauth/main/docs/en/models-login.jpg"
       ]
     },
     "marketplace": {
